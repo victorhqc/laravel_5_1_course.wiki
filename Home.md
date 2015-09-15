@@ -1,0 +1,2 @@
+Welcome to the laravel_5_1_course wiki!
+This repository is to be used as an introduction course to Laravel 5.1 making a small and demo Bank application. This code is no appropriate for production environments!
